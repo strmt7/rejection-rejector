@@ -62,7 +62,7 @@ jobs:
         with:
           toolchain: 1.99.1
       - name: Install cargo-auditable
-        uses: taiki-e/install-action@86f7a0ffb25f40114606501a311ebcfaf882ea32 # v2.88.0
+        uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b # v2.91.7
         with:
           tool: cargo-auditable@0.7.7
           checksum: true
